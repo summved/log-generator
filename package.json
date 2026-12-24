@@ -127,7 +127,7 @@
   "license": "PolyForm-Noncommercial-1.0.0",
   "dependencies": {
     "@faker-js/faker": "10.6.0",
-    "axios": "^1.12.2",
+    "axios": "^1.22.0",
     "commander": "^14.0.1",
     "fs-extra": "^11.2.0",
     "js-yaml": "^4.1.0",
